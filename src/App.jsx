@@ -330,13 +330,13 @@ export const CASES = [
 const SERVICES = [
   {
     title: 'Визуализация жилых комплексов',
-    price: 'от 120 000 ₽',
+    price: 'от 204 000 ₽',
     img: '/renders/1_GOLDEN_HOUR/gh-5.jpg',
     desc: 'Моделирование по Archicad / DWG, 6–10 продающих ракурсов, благоустройство двора, вечерний свет «Золотой час» и материалы для Дом.РФ.',
   },
   {
     title: 'Коттеджные посёлки и частные дома',
-    price: 'от 30 000 ₽',
+    price: 'от 83 000 ₽',
     img: '/renders/4_YANKITO_HOTEL/yn-3.jpg',
     desc: 'Фасады, генплан посёлка, ландшафт и вечернее освещение в разрешении 4K UHD — для старта продаж и презентаций инвесторам.',
   },
@@ -702,17 +702,19 @@ function LightingCompare() {
           />
         </div>
 
-        <div className="pointer-events-none absolute left-3 top-3 rounded-lg border border-white/15 bg-[#08090c]/80 px-3 py-1.5 backdrop-blur sm:left-4 sm:top-4">
-          <span className="flex items-center gap-1.5 text-[9.5px] font-medium uppercase tracking-[0.14em] text-zinc-100 sm:text-[10px] sm:tracking-[0.16em]">
-            <span className="h-1.5 w-1.5 rounded-full bg-zinc-300" />
-            Дневное освещение
+        <div className="pointer-events-none absolute left-2.5 top-2.5 max-w-[44%] rounded-md border border-white/15 bg-[#08090c]/80 px-2 py-1 backdrop-blur sm:left-4 sm:top-4 sm:max-w-none sm:rounded-lg sm:px-3 sm:py-1.5">
+          <span className="flex items-center gap-1.5 text-[9px] font-medium uppercase tracking-[0.1em] text-zinc-100 sm:text-[10px] sm:tracking-[0.16em]">
+            <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-zinc-300" />
+            <span className="sm:hidden">День</span>
+            <span className="hidden sm:inline">Дневное освещение</span>
           </span>
         </div>
 
-        <div className="pointer-events-none absolute right-3 top-3 rounded-lg border border-amber-400/30 bg-[#08090c]/80 px-3 py-1.5 backdrop-blur sm:right-4 sm:top-4">
-          <span className="flex items-center gap-1.5 text-[9.5px] font-medium uppercase tracking-[0.14em] text-amber-300 sm:text-[10px] sm:tracking-[0.16em]">
-            <span className="h-1.5 w-1.5 rounded-full bg-amber-400" />
-            Золотой час · Вечерний свет
+        <div className="pointer-events-none absolute right-2.5 top-2.5 max-w-[52%] rounded-md border border-amber-400/30 bg-[#08090c]/80 px-2 py-1 backdrop-blur sm:right-4 sm:top-4 sm:max-w-none sm:rounded-lg sm:px-3 sm:py-1.5">
+          <span className="flex items-center gap-1.5 text-[9px] font-medium uppercase tracking-[0.1em] text-amber-300 sm:text-[10px] sm:tracking-[0.16em]">
+            <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-amber-400" />
+            <span className="sm:hidden">Золотой час</span>
+            <span className="hidden sm:inline">Золотой час · Вечерний свет</span>
           </span>
         </div>
 
@@ -751,15 +753,22 @@ function LightingCompare() {
 
 function Logo({ onClick }) {
   return (
-    <button type="button" onClick={onClick} className="flex shrink-0 items-center gap-3 text-left" aria-label="ГРАДФОКУС — на главную">
+    <button
+      type="button"
+      onClick={onClick}
+      className="flex min-w-0 items-center gap-2 text-left sm:gap-3 sm:shrink-0"
+      aria-label="ГРАДФОКУС — на главную"
+    >
       <img
         src="/renders/logo.jpg"
         alt="Логотип студии ГРАДФОКУС"
-        className="h-11 w-11 shrink-0 rounded-xl object-cover ring-1 ring-white/15"
+        className="h-9 w-9 shrink-0 rounded-xl object-cover ring-1 ring-white/15 sm:h-11 sm:w-11"
       />
-      <span className="leading-tight">
-        <span className="block text-[14px] font-semibold tracking-[0.2em] text-white sm:text-[15px]">ГРАДФОКУС</span>
-        <span className="mt-1 block text-[9px] uppercase leading-tight tracking-[0.08em] text-amber-400 min-[1440px]:text-[10px] min-[1440px]:tracking-[0.14em]">
+      <span className="min-w-0 leading-tight">
+        <span className="block truncate text-[13px] font-semibold tracking-[0.16em] text-white sm:text-[14px] sm:tracking-[0.2em] min-[1440px]:text-[15px]">
+          ГРАДФОКУС
+        </span>
+        <span className="mt-0.5 block truncate text-[8px] uppercase leading-tight tracking-[0.04em] text-amber-400 min-[400px]:text-[9px] sm:mt-1 sm:tracking-[0.08em] min-[1440px]:text-[10px] min-[1440px]:tracking-[0.14em]">
           Архитектурная 3D-визуализация
         </span>
       </span>
@@ -785,7 +794,7 @@ export function Header({ page, onNavigate }) {
 
   return (
     <header className="sticky top-0 z-50 border-b border-white/[0.08] bg-[#08090c]/85 backdrop-blur-xl">
-      <div className="mx-auto flex h-[78px] max-w-[1720px] items-center gap-3 px-5 sm:px-6 min-[1440px]:gap-4 min-[1600px]:px-8">
+      <div className="mx-auto flex h-[72px] w-full max-w-[1720px] min-w-0 items-center gap-2 px-4 sm:h-[78px] sm:gap-3 sm:px-6 min-[1440px]:gap-4 min-[1600px]:px-8">
         <Logo onClick={() => onNavigate('home')} />
 
         <nav
@@ -812,7 +821,7 @@ export function Header({ page, onNavigate }) {
           })}
         </nav>
 
-        <div className="ml-auto flex shrink-0 items-center gap-3 min-[1440px]:ml-0">
+        <div className="ml-auto flex shrink-0 items-center gap-2 sm:gap-3 min-[1440px]:ml-0">
           <a
             href={PHONE_HREF}
             className="hidden items-center gap-2 whitespace-nowrap text-[13px] text-zinc-300 transition hover:text-amber-300 min-[1280px]:inline-flex min-[1440px]:text-[13.5px]"
@@ -820,15 +829,16 @@ export function Header({ page, onNavigate }) {
             <Phone className="h-4 w-4 text-amber-400" />
             {PHONE_DISPLAY}
           </a>
-          <PrimaryButton onClick={() => onNavigate('calculator')} className="whitespace-nowrap !px-4 !py-2.5 text-[13px] min-[1440px]:!px-5">
-            Рассчитать смету
+          <PrimaryButton onClick={() => onNavigate('calculator')} className="whitespace-nowrap !px-2.5 !py-1.5 text-[12px] min-[400px]:!px-3 min-[400px]:!py-2 sm:text-[13px] sm:!px-4 sm:!py-2.5 min-[1440px]:!px-5">
+            <span className="min-[400px]:hidden">Смета</span>
+            <span className="hidden min-[400px]:inline">Рассчитать смету</span>
           </PrimaryButton>
           <button
             type="button"
             onClick={() => setMenuOpen((open) => !open)}
             aria-label={menuOpen ? 'Закрыть меню' : 'Открыть меню'}
             aria-expanded={menuOpen}
-            className="grid h-10 w-10 place-items-center rounded-xl border border-white/12 bg-white/[0.03] text-zinc-200 transition hover:border-amber-400/50 hover:text-amber-300 min-[1280px]:hidden"
+            className="grid h-10 w-10 shrink-0 place-items-center rounded-xl border border-white/12 bg-white/[0.03] text-zinc-200 transition hover:border-amber-400/50 hover:text-amber-300 min-[1280px]:hidden"
           >
             {menuOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
           </button>
@@ -836,38 +846,38 @@ export function Header({ page, onNavigate }) {
       </div>
 
       {menuOpen ? (
-        <div className="border-t border-white/[0.08] bg-[#0a0b0f]/98 backdrop-blur-xl min-[1280px]:hidden">
-          <div className="mx-auto max-w-[1720px] px-5 py-4 sm:px-8">
+        <div className="overflow-x-hidden border-t border-white/[0.08] bg-[#0a0b0f]/98 backdrop-blur-xl min-[1280px]:hidden">
+          <div className="mx-auto w-full max-w-[1720px] px-4 py-4 sm:px-8">
             <div className="grid grid-cols-1 gap-1 sm:grid-cols-2">
               {NAV.map((item) => (
                 <button
                   key={item.id}
                   type="button"
                   onClick={() => onNavigate(item.id)}
-                  className={`flex items-center justify-between rounded-xl px-3 py-2.5 text-left text-sm transition ${
+                  className={`flex min-w-0 items-center justify-between rounded-xl px-3 py-2.5 text-left text-sm transition ${
                     page === item.id
                       ? 'bg-amber-400/10 text-amber-300'
                       : 'text-zinc-300 hover:bg-white/[0.04] hover:text-white'
                   }`}
                 >
-                  {item.label}
-                  {page === item.id ? <span className="h-1.5 w-1.5 rounded-full bg-amber-400" /> : null}
+                  <span className="truncate">{item.label}</span>
+                  {page === item.id ? <span className="ml-3 h-1.5 w-1.5 shrink-0 rounded-full bg-amber-400" /> : null}
                 </button>
               ))}
             </div>
             <div className="mt-3 flex flex-col gap-2 border-t border-white/[0.08] pt-3 text-sm sm:flex-row sm:items-center sm:justify-between">
-              <a href={PHONE_HREF} className="inline-flex items-center gap-2 text-zinc-300 hover:text-amber-300">
-                <Phone className="h-4 w-4 text-amber-400" />
-                {PHONE_DISPLAY}
+              <a href={PHONE_HREF} className="inline-flex min-w-0 items-center gap-2 text-zinc-300 hover:text-amber-300">
+                <Phone className="h-4 w-4 shrink-0 text-amber-400" />
+                <span className="truncate">{PHONE_DISPLAY}</span>
               </a>
               <a
                 href={TELEGRAM_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 text-zinc-300 hover:text-amber-300"
+                className="inline-flex min-w-0 items-center gap-2 text-zinc-300 hover:text-amber-300"
               >
-                <Send className="h-4 w-4 text-amber-400" />
-                Telegram @apex_vision_studio
+                <Send className="h-4 w-4 shrink-0 text-amber-400" />
+                <span className="truncate">Telegram @apex_vision_studio</span>
               </a>
             </div>
           </div>
