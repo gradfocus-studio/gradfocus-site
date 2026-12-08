@@ -95,19 +95,19 @@ const STATS = [
 ];
 
 const GOLDEN_HOUR_GALLERY = [
-  { id: 1, title: 'ЖК «Золотой час» (ракурс 1)', src: '/renders/1_GOLDEN_HOUR/gh-1.jpg' },
-  { id: 2, title: 'ЖК «Золотой час» (ракурс 2)', src: '/renders/1_GOLDEN_HOUR/gh-2-2.jpg' },
-  { id: 3, title: 'ЖК «Золотой час» (ракурс 3)', src: '/renders/1_GOLDEN_HOUR/gh-3.jpg' },
-  { id: 4, title: 'ЖК «Золотой час» (ракурс 4)', src: '/renders/1_GOLDEN_HOUR/gh-4.jpg' },
-  { id: 5, title: 'ЖК «Золотой час» (ракурс 5)', src: '/renders/1_GOLDEN_HOUR/gh-5.jpg' },
-  { id: 6, title: 'ЖК «Золотой час» (ракурс 6)', src: '/renders/1_GOLDEN_HOUR/gh-6.jpg' },
+  { id: 1, title: 'ЖК «Золотой час» (ракурс 1)', src: '/renders/1_GOLDEN_HOUR/gh-1.jpg', alt: '3D-визуализация ЖК «Золотой час» в Благовещенске — общий вид жилого комплекса' },
+  { id: 2, title: 'ЖК «Золотой час» (ракурс 2)', src: '/renders/1_GOLDEN_HOUR/gh-2-2.jpg', alt: '3D-визуализация жилого комплекса «Золотой час» в Благовещенске — фасады и двор' },
+  { id: 3, title: 'ЖК «Золотой час» (ракурс 3)', src: '/renders/1_GOLDEN_HOUR/gh-3.jpg', alt: '3D-визуализация ЖК «Золотой час» в Благовещенске — благоустройство придомовой территории' },
+  { id: 4, title: 'ЖК «Золотой час» (ракурс 4)', src: '/renders/1_GOLDEN_HOUR/gh-4.jpg', alt: '3D-визуализация жилого комплекса «Золотой час» в Благовещенске — ракурс на корпус и подъезд' },
+  { id: 5, title: 'ЖК «Золотой час» (ракурс 5)', src: '/renders/1_GOLDEN_HOUR/gh-5.jpg', alt: '3D-визуализация ЖК «Золотой час» в Благовещенске, Амурская область — вечерний ракурс' },
+  { id: 6, title: 'ЖК «Золотой час» (ракурс 6)', src: '/renders/1_GOLDEN_HOUR/gh-6.jpg', alt: '3D-визуализация ЖК «Золотой час» в Благовещенске — дневной вид фасадов' },
 ];
 
 const MONOLITH_GALLERY = [
-  { id: 1, title: 'Деловой центр «Монолит» (ракурс 1)', src: '/renders/2_MONOLITH/mn-1.jpg' },
-  { id: 2, title: 'Деловой центр «Монолит» (ракурс 2)', src: '/renders/2_MONOLITH/mn-2.jpg' },
-  { id: 3, title: 'Деловой центр «Монолит» (ракурс 3)', src: '/renders/2_MONOLITH/mn-3.jpg' },
-  { id: 4, title: 'Деловой центр «Монолит» (ракурс 4)', src: '/renders/2_MONOLITH/mn-4.jpg' },
+  { id: 1, title: 'Деловой центр «Монолит» (ракурс 1)', src: '/renders/2_MONOLITH/mn-1.jpg', alt: '3D-визуализация делового центра «Монолит» в Благовещенске — фасад и входная группа' },
+  { id: 2, title: 'Деловой центр «Монолит» (ракурс 2)', src: '/renders/2_MONOLITH/mn-2.jpg', alt: '3D-визуализация бизнес-центра «Монолит» в Благовещенске — панорамное остекление' },
+  { id: 3, title: 'Деловой центр «Монолит» (ракурс 3)', src: '/renders/2_MONOLITH/mn-3.jpg', alt: '3D-визуализация делового центра «Монолит», Амурская область — вечерняя подсветка фасада' },
+  { id: 4, title: 'Деловой центр «Монолит» (ракурс 4)', src: '/renders/2_MONOLITH/mn-4.jpg', alt: '3D-визуализация общественно-делового комплекса «Монолит» в Благовещенске — городской ракурс' },
 ];
 
 const LOKOMOTIV_GALLERY = Array.from({ length: 16 }, (_, index) => {
@@ -116,6 +116,7 @@ const LOKOMOTIV_GALLERY = Array.from({ length: 16 }, (_, index) => {
     id: number,
     title: `ЖК «Локомотив» (ракурс ${number})`,
     src: `/renders/3_LOKOMOTIV/lk-${number}.jpg`,
+    alt: `3D-визуализация жилого квартала «Локомотив» в Благовещенске — ракурс ${number}`,
   };
 });
 
@@ -125,60 +126,63 @@ const YANKITO_GALLERY = Array.from({ length: 7 }, (_, index) => {
     id: number,
     title: `Отель «Янкито» (ракурс ${number})`,
     src: `/renders/4_YANKITO_HOTEL/yn-${number}.jpg`,
+    alt: `3D-визуализация гостиничного комплекса «Янкито» на острове Итуруп, ДФО — ракурс ${number}`,
   };
 });
 
 const BUSINESS_CENTER_GALLERY = [
-  { id: 1, title: 'Бизнес-центр (г. Благовещенск) (ракурс 1)', src: '/renders/5_BUSINESS_CENTER/bc-cover.jpg' },
-  { id: 2, title: 'Бизнес-центр (г. Благовещенск) (ракурс 2)', src: '/renders/5_BUSINESS_CENTER/bc-1.jpg' },
-  { id: 3, title: 'Бизнес-центр (г. Благовещенск) (ракурс 3)', src: '/renders/5_BUSINESS_CENTER/bc-2.jpg' },
-  { id: 4, title: 'Бизнес-центр (г. Благовещенск) (ракурс 4)', src: '/renders/5_BUSINESS_CENTER/bc-3.jpg' },
-  { id: 5, title: 'Бизнес-центр (г. Благовещенск) (ракурс 5)', src: '/renders/5_BUSINESS_CENTER/bc-4.jpg' },
+  { id: 1, title: 'Бизнес-центр (г. Благовещенск) (ракурс 1)', src: '/renders/5_BUSINESS_CENTER/bc-cover.jpg', alt: '3D-визуализация бизнес-центра в Благовещенске — общий вид офисного здания' },
+  { id: 2, title: 'Бизнес-центр (г. Благовещенск) (ракурс 2)', src: '/renders/5_BUSINESS_CENTER/bc-1.jpg', alt: '3D-визуализация офисного центра в Благовещенске, Амурская область — фасад и благоустройство' },
+  { id: 3, title: 'Бизнес-центр (г. Благовещенск) (ракурс 3)', src: '/renders/5_BUSINESS_CENTER/bc-2.jpg', alt: '3D-визуализация бизнес-центра в Благовещенске — ракурс на входную группу' },
+  { id: 4, title: 'Бизнес-центр (г. Благовещенск) (ракурс 4)', src: '/renders/5_BUSINESS_CENTER/bc-3.jpg', alt: '3D-визуализация офисного здания в Благовещенске — панорамное остекление' },
+  { id: 5, title: 'Бизнес-центр (г. Благовещенск) (ракурс 5)', src: '/renders/5_BUSINESS_CENTER/bc-4.jpg', alt: '3D-визуализация бизнес-центра в Благовещенске — вечерний вид' },
 ];
 
 const NA_STROY_GALLERY = [
-  { id: 1, title: 'Торговый центр «НА, СТРОЙ» (ракурс 1)', src: '/renders/6_NA_STROY/ns-cover.jpg' },
-  { id: 2, title: 'Торговый центр «НА, СТРОЙ» (ракурс 2)', src: '/renders/6_NA_STROY/ns-1.jpg' },
-  { id: 3, title: 'Торговый центр «НА, СТРОЙ» (ракурс 3)', src: '/renders/6_NA_STROY/ns-2.jpeg' },
-  { id: 4, title: 'Торговый центр «НА, СТРОЙ» (ракурс 4)', src: '/renders/6_NA_STROY/ns-3.jpg' },
+  { id: 1, title: 'Торговый центр «НА, СТРОЙ» (ракурс 1)', src: '/renders/6_NA_STROY/ns-cover.jpg', alt: '3D-визуализация фасада торгового центра «НА, СТРОЙ» в Благовещенске — дневной ракурс' },
+  { id: 2, title: 'Торговый центр «НА, СТРОЙ» (ракурс 2)', src: '/renders/6_NA_STROY/ns-1.jpg', alt: '3D-визуализация магазина «НА, СТРОЙ» в Благовещенске — обновление фасада для АГО' },
+  { id: 3, title: 'Торговый центр «НА, СТРОЙ» (ракурс 3)', src: '/renders/6_NA_STROY/ns-2.jpeg', alt: '3D-визуализация торгового центра «НА, СТРОЙ», Амурская область — вечерняя подсветка' },
+  { id: 4, title: 'Торговый центр «НА, СТРОЙ» (ракурс 4)', src: '/renders/6_NA_STROY/ns-3.jpg', alt: '3D-визуализация фасада «НА, СТРОЙ» в Благовещенске — ракурс на входную группу' },
 ];
 
 const FACADE_CONCEPTS_GALLERY = [
-  { id: 1, title: 'Варианты фасадов бизнес-центра — концепция 1, вечер (ракурс 1)', src: '/renders/7_FACADE_CONCEPTS/fa-cover.jpg' },
-  { id: 2, title: 'Варианты фасадов бизнес-центра — концепция 1, день (ракурс 2)', src: '/renders/7_FACADE_CONCEPTS/fa-1.jpg' },
-  { id: 3, title: 'Варианты фасадов бизнес-центра — концепция 2, вечер (ракурс 3)', src: '/renders/7_FACADE_CONCEPTS/fa-2.jpg' },
-  { id: 4, title: 'Варианты фасадов бизнес-центра — концепция 2, день (ракурс 4)', src: '/renders/7_FACADE_CONCEPTS/fa-3.jpg' },
-  { id: 5, title: 'Варианты фасадов бизнес-центра — концепция 3, вечер (ракурс 5)', src: '/renders/7_FACADE_CONCEPTS/fa-4.jpg' },
-  { id: 6, title: 'Варианты фасадов бизнес-центра — концепция 3, день (ракурс 6)', src: '/renders/7_FACADE_CONCEPTS/fa-5.jpg' },
-  { id: 7, title: 'Варианты фасадов бизнес-центра — концепция 4, вечер (ракурс 7)', src: '/renders/7_FACADE_CONCEPTS/fa-6.jpg' },
-  { id: 8, title: 'Варианты фасадов бизнес-центра — концепция 4, день (ракурс 8)', src: '/renders/7_FACADE_CONCEPTS/fa-7.jpg' },
+  { id: 1, title: 'Варианты фасадов бизнес-центра — концепция 1, вечер (ракурс 1)', src: '/renders/7_FACADE_CONCEPTS/fa-cover.jpg', alt: '3D-визуализация фасадной концепции бизнес-центра в Благовещенске — вариант 1, вечерняя подсветка' },
+  { id: 2, title: 'Варианты фасадов бизнес-центра — концепция 1, день (ракурс 2)', src: '/renders/7_FACADE_CONCEPTS/fa-1.jpg', alt: '3D-визуализация фасадов делового центра в Благовещенске — концепция 1, дневной ракурс' },
+  { id: 3, title: 'Варианты фасадов бизнес-центра — концепция 2, вечер (ракурс 3)', src: '/renders/7_FACADE_CONCEPTS/fa-2.jpg', alt: 'Фасадная концепция бизнес-центра для АГО в Благовещенске — вариант 2, вечер' },
+  { id: 4, title: 'Варианты фасадов бизнес-центра — концепция 2, день (ракурс 4)', src: '/renders/7_FACADE_CONCEPTS/fa-3.jpg', alt: '3D-визуализация фасада делового центра в Благовещенске, Амурская область — концепция 2, день' },
+  { id: 5, title: 'Варианты фасадов бизнес-центра — концепция 3, вечер (ракурс 5)', src: '/renders/7_FACADE_CONCEPTS/fa-4.jpg', alt: '3D-визуализация фасадной концепции бизнес-центра в Благовещенске — вариант 3, вечер' },
+  { id: 6, title: 'Варианты фасадов бизнес-центра — концепция 3, день (ракурс 6)', src: '/renders/7_FACADE_CONCEPTS/fa-5.jpg', alt: '3D-визуализация фасадов бизнес-центра в Благовещенске — концепция 3, дневной свет' },
+  { id: 7, title: 'Варианты фасадов бизнес-центра — концепция 4, вечер (ракурс 7)', src: '/renders/7_FACADE_CONCEPTS/fa-6.jpg', alt: 'Концепция фасада делового центра для согласования АГО, Благовещенск — вариант 4, вечер' },
+  { id: 8, title: 'Варианты фасадов бизнес-центра — концепция 4, день (ракурс 8)', src: '/renders/7_FACADE_CONCEPTS/fa-7.jpg', alt: '3D-визуализация фасадной концепции бизнес-центра в Благовещенске — вариант 4, день' },
 ];
 
 const BANK_INTERIORS_GALLERY = [
-  { id: 1, title: 'Вестибюль, вариант 1 (ракурс 1)', src: '/renders/8_BANK_INTERIORS/bi-1.jpeg' },
-  { id: 2, title: 'Вестибюль, вариант 2 (ракурс 2)', src: '/renders/8_BANK_INTERIORS/bi-2.jpeg' },
-  { id: 3, title: 'Рабочий кабинет, вариант 1 (ракурс 3)', src: '/renders/8_BANK_INTERIORS/bi-3.jpg' },
-  { id: 4, title: 'Рабочий кабинет, вариант 2 (ракурс 4)', src: '/renders/8_BANK_INTERIORS/bi-4.jpg' },
-  { id: 5, title: 'Офисный коридор, вариант 1 (ракурс 5)', src: '/renders/8_BANK_INTERIORS/bi-5.jpg' },
-  { id: 6, title: 'Офисный коридор, вариант 2 (ракурс 6)', src: '/renders/8_BANK_INTERIORS/bi-6.jpg' },
-  { id: 7, title: 'Лестничный холл, вариант 1 (ракурс 7)', src: '/renders/8_BANK_INTERIORS/bi-7.jpg' },
-  { id: 8, title: 'Лестничный холл, вариант 2 (ракурс 8)', src: '/renders/8_BANK_INTERIORS/bi-8.jpg' },
-  { id: 9, title: 'Санузел, вариант 1 (ракурс 9)', src: '/renders/8_BANK_INTERIORS/bi-9.jpg' },
-  { id: 10, title: 'Санузел, вариант 2 (ракурс 10)', src: '/renders/8_BANK_INTERIORS/bi-10.jpg' },
+  { id: 1, title: 'Вестибюль, вариант 1 (ракурс 1)', src: '/renders/8_BANK_INTERIORS/bi-1.jpeg', alt: '3D-визуализация интерьера вестибюля делового центра в Благовещенске — вариант 1' },
+  { id: 2, title: 'Вестибюль, вариант 2 (ракурс 2)', src: '/renders/8_BANK_INTERIORS/bi-2.jpeg', alt: '3D-визуализация интерьера вестибюля бизнес-центра в Благовещенске — вариант 2' },
+  { id: 3, title: 'Рабочий кабинет, вариант 1 (ракурс 3)', src: '/renders/8_BANK_INTERIORS/bi-3.jpg', alt: '3D-визуализация интерьера рабочего кабинета в Благовещенске — вариант 1' },
+  { id: 4, title: 'Рабочий кабинет, вариант 2 (ракурс 4)', src: '/renders/8_BANK_INTERIORS/bi-4.jpg', alt: '3D-визуализация интерьера кабинета банковского офиса в Благовещенске — вариант 2' },
+  { id: 5, title: 'Офисный коридор, вариант 1 (ракурс 5)', src: '/renders/8_BANK_INTERIORS/bi-5.jpg', alt: '3D-визуализация офисного коридора в деловом центре Благовещенска — вариант 1' },
+  { id: 6, title: 'Офисный коридор, вариант 2 (ракурс 6)', src: '/renders/8_BANK_INTERIORS/bi-6.jpg', alt: '3D-визуализация интерьера офисного коридора в Благовещенске — вариант 2' },
+  { id: 7, title: 'Лестничный холл, вариант 1 (ракурс 7)', src: '/renders/8_BANK_INTERIORS/bi-7.jpg', alt: '3D-визуализация лестничного холла бизнес-центра в Благовещенске — вариант 1' },
+  { id: 8, title: 'Лестничный холл, вариант 2 (ракурс 8)', src: '/renders/8_BANK_INTERIORS/bi-8.jpg', alt: '3D-визуализация интерьера лестничного холла в Благовещенске — вариант 2' },
+  { id: 9, title: 'Санузел, вариант 1 (ракурс 9)', src: '/renders/8_BANK_INTERIORS/bi-9.jpg', alt: '3D-визуализация интерьера санузла в коммерческом здании Благовещенска — вариант 1' },
+  { id: 10, title: 'Санузел, вариант 2 (ракурс 10)', src: '/renders/8_BANK_INTERIORS/bi-10.jpg', alt: '3D-визуализация интерьера санузла в деловом центре Благовещенска — вариант 2' },
 ];
 
 const BEREG_ZEI_GALLERY = [
-  { id: 1, title: 'Концепция коттеджного посёлка на р. Зея (ракурс 1)', src: '/renders/9_BEREG_ZEI/bz-cover.jpg' },
-  { id: 2, title: 'Концепция коттеджного посёлка на р. Зея (ракурс 2)', src: '/renders/9_BEREG_ZEI/bz-1.jpg' },
-  { id: 3, title: 'Концепция коттеджного посёлка на р. Зея (ракурс 3)', src: '/renders/9_BEREG_ZEI/bz-2.jpg' },
-  { id: 4, title: 'Концепция коттеджного посёлка на р. Зея (ракурс 4)', src: '/renders/9_BEREG_ZEI/bz-3.jpg' },
-  { id: 5, title: 'Концепция коттеджного посёлка на р. Зея (ракурс 5)', src: '/renders/9_BEREG_ZEI/bz-4.jpg' },
-  { id: 6, title: 'Концепция коттеджного посёлка на р. Зея (ракурс 6)', src: '/renders/9_BEREG_ZEI/bz-5.jpg' },
+  { id: 1, title: 'Концепция коттеджного посёлка на р. Зея (ракурс 1)', src: '/renders/9_BEREG_ZEI/bz-cover.jpg', alt: '3D-визуализация коттеджного посёлка на реке Зея под Благовещенском — общий вид концепции' },
+  { id: 2, title: 'Концепция коттеджного посёлка на р. Зея (ракурс 2)', src: '/renders/9_BEREG_ZEI/bz-1.jpg', alt: '3D-визуализация загородного посёлка на реке Зея, Амурская область — благоустройство набережной' },
+  { id: 3, title: 'Концепция коттеджного посёлка на р. Зея (ракурс 3)', src: '/renders/9_BEREG_ZEI/bz-2.jpg', alt: '3D-визуализация коттеджного посёлка под Благовещенском — жилые дома и территория' },
+  { id: 4, title: 'Концепция коттеджного посёлка на р. Зея (ракурс 4)', src: '/renders/9_BEREG_ZEI/bz-3.jpg', alt: '3D-визуализация концепции коттеджного посёлка на р. Зея — вид на дома и ландшафт' },
+  { id: 5, title: 'Концепция коттеджного посёлка на р. Зея (ракурс 5)', src: '/renders/9_BEREG_ZEI/bz-4.jpg', alt: '3D-визуализация коттеджного посёлка в Амурской области — вечерний ракурс территории' },
+  { id: 6, title: 'Концепция коттеджного посёлка на р. Зея (ракурс 6)', src: '/renders/9_BEREG_ZEI/bz-5.jpg', alt: '3D-визуализация загородного коттеджного посёлка на реке Зея — рекреационная зона' },
 ];
 
 export const CASES = [
   {
     id: 'golden-hour',
+    coverAlt: '3D-визуализация жилого комплекса «Золотой час» в Благовещенске — превью проекта',
+    heroAlt: '3D-визуализация ЖК «Золотой час» в Благовещенске, Амурская область — главный ракурс',
     ready: true,
     title: 'ЖК «ЗОЛОТОЙ ЧАС»',
     subtitle: 'Жилой комплекс · 1 и 2 очередь',
@@ -192,6 +196,8 @@ export const CASES = [
   },
   {
     id: 'monolith',
+    coverAlt: '3D-визуализация делового центра «Монолит» в Благовещенске — превью проекта',
+    heroAlt: '3D-визуализация бизнес-центра «Монолит» в Благовещенске, ДФО — главный ракурс',
     ready: true,
     title: 'Деловой центр «МОНОЛИТ»',
     subtitle: 'Общественно-деловой комплекс класса А',
@@ -206,6 +212,8 @@ export const CASES = [
   },
   {
     id: 'lokomotiv',
+    coverAlt: '3D-визуализация жилого квартала «Локомотив» в Благовещенске — превью проекта',
+    heroAlt: '3D-визуализация ЖК «Локомотив» в Благовещенске, Амурская область — главный ракурс',
     ready: true,
     title: 'ЖК «ЛОКОМОТИВ»',
     subtitle: 'Жилой квартал комфорт-класса · Застройщик «Благовещенскстрой»',
@@ -225,6 +233,8 @@ export const CASES = [
   },
   {
     id: 'yankito',
+    coverAlt: '3D-визуализация гостиничного комплекса «Янкито» на острове Итуруп — превью проекта',
+    heroAlt: '3D-визуализация отеля «Янкито» на острове Итуруп, ДФО — главный ракурс',
     ready: true,
     title: 'Гостиничный комплекс «ОТЕЛЬ ЯНКИТО»',
     subtitle: 'Курортный комплекс и береговая инфраструктура · о. Итуруп, ДФО',
@@ -238,6 +248,8 @@ export const CASES = [
   },
   {
     id: 'business-center',
+    coverAlt: '3D-визуализация бизнес-центра в Благовещенске — превью проекта',
+    heroAlt: '3D-визуализация офисного бизнес-центра в Благовещенске — главный ракурс',
     ready: true,
     title: 'Бизнес-центр (г. Благовещенск)',
     subtitle: 'Офисная недвижимость',
@@ -252,6 +264,8 @@ export const CASES = [
   },
   {
     id: 'na-stroy',
+    coverAlt: '3D-визуализация торгового центра «НА, СТРОЙ» в Благовещенске — превью проекта',
+    heroAlt: '3D-визуализация фасада магазина «НА, СТРОЙ» в Благовещенске для АГО — главный ракурс',
     ready: true,
     title: 'Торговый центр «НА, СТРОЙ» (г. Благовещенск)',
     subtitle: 'Коммерческая недвижимость / Согласование АГО',
@@ -265,6 +279,8 @@ export const CASES = [
   },
   {
     id: 'c7',
+    coverAlt: '3D-визуализация фасадных концепций бизнес-центра в Благовещенске — превью проекта',
+    heroAlt: '3D-визуализация вариантов фасадов делового центра в Благовещенске для согласования АГО — главный ракурс',
     ready: true,
     title: 'Варианты фасадов бизнес-центра (г. Благовещенск)',
     subtitle: '4 концепции фасада для согласования АГО',
@@ -279,6 +295,8 @@ export const CASES = [
   },
   {
     id: 'c8',
+    coverAlt: '3D-визуализация коммерческих интерьеров делового центра в Благовещенске — превью проекта',
+    heroAlt: '3D-визуализация интерьера вестибюля бизнес-центра в Благовещенске — главный ракурс',
     ready: true,
     title: 'Интерьеры делового центра и отделения банка (г. Благовещенск)',
     subtitle: 'Вариантная 3D-проработка 5 функциональных зон',
@@ -293,6 +311,8 @@ export const CASES = [
   },
   {
     id: 'c9',
+    coverAlt: '3D-визуализация коттеджного посёлка на реке Зея под Благовещенском — превью проекта',
+    heroAlt: '3D-визуализация концепции коттеджного посёлка на реке Зея, Амурская область — главный ракурс',
     ready: true,
     title: 'Концепция коттеджного посёлка на р. Зея (г. Благовещенск)',
     subtitle: 'Архитектурный дизайн-код, варианты домов и благоустройства',
@@ -668,7 +688,7 @@ function LightingCompare() {
       >
         <img
           src={COMPARE_EVENING}
-          alt="ЖК «Золотой час» в тёплом вечернем свете"
+          alt="3D-визуализация ЖК «Золотой час» в Благовещенске — вечерний сценарий освещения"
           draggable={false}
           className="pointer-events-none absolute inset-0 h-full w-full object-cover"
         />
@@ -676,7 +696,7 @@ function LightingCompare() {
         <div className="absolute inset-0 overflow-hidden" style={{ clipPath: `inset(0 ${100 - position}% 0 0)` }}>
           <img
             src={COMPARE_DAY}
-            alt="ЖК «Золотой час» при дневном освещении"
+            alt="3D-визуализация ЖК «Золотой час» в Благовещенске — дневной сценарий освещения"
             draggable={false}
             className="pointer-events-none absolute inset-0 h-full w-full object-cover"
           />
@@ -869,7 +889,7 @@ export function HomePage({ onNavigate }) {
           <div className="relative overflow-hidden rounded-[26px] border border-white/12 bg-[#0b0c10] shadow-[0_50px_140px_-50px_rgba(0,0,0,0.95)]">
             <img
               src="/renders/hero-clean.jpg"
-              alt="Архитектурная 3D-визуализация проекта студии ГРАДФОКУС"
+              alt="Архитектурная 3D-визуализация жилого комплекса в Благовещенске — студия ГРАДФОКУС"
               className="absolute inset-0 h-full w-full object-cover object-center"
             />
             <div
@@ -884,7 +904,7 @@ export function HomePage({ onNavigate }) {
             <div className="relative flex min-h-[520px] flex-col justify-center px-6 py-14 sm:min-h-[560px] sm:px-12 lg:px-16 lg:py-20">
               <div className="max-w-2xl">
                 <div className="hero-reveal" style={{ animationDelay: '0.1s' }}>
-                  <Eyebrow>Студия архитектурной визуализации</Eyebrow>
+                  <Eyebrow>Студия 3D-визуализации · Благовещенск</Eyebrow>
                 </div>
 
                 <h1
@@ -933,7 +953,7 @@ export function HomePage({ onNavigate }) {
 
               <div className="mt-12 hidden items-center gap-3 text-[11px] uppercase tracking-[0.22em] text-zinc-300/90 drop-shadow-[0_1px_8px_rgba(0,0,0,0.9)] lg:absolute lg:bottom-8 lg:right-12 lg:mt-0 lg:flex">
                 <span className="h-px w-10 bg-amber-400/60" />
-                Render · 4K UHD
+                Благовещенск · ДФО · 4K
               </div>
             </div>
           </div>
@@ -1068,7 +1088,7 @@ function Lightbox({ items, index, onClose, onStep }) {
         <img
           key={item.src}
           src={item.src}
-          alt={item.title}
+          alt={item.alt || item.title}
           className="max-h-full max-w-full rounded-xl border border-white/10 object-contain shadow-2xl"
         />
 
@@ -1122,7 +1142,7 @@ export function PortfolioPage({ activeCase, onOpenCase, onCloseCase }) {
             <div className="relative h-[300px] overflow-hidden sm:h-[380px] lg:h-[440px]">
               <img
                 src={activeCase.hero ?? activeCase.cover}
-                alt={activeCase.title}
+                alt={activeCase.heroAlt || activeCase.coverAlt || activeCase.title}
                 className={`h-full w-full object-cover ${activeCase.heroPosition || 'object-center'}`}
               />
               <div className="absolute inset-0 bg-gradient-to-tr from-[#08090c]/90 via-[#08090c]/30 to-transparent" />
@@ -1193,7 +1213,7 @@ export function PortfolioPage({ activeCase, onOpenCase, onCloseCase }) {
                 <div className="relative aspect-[16/10] overflow-hidden">
                   <img
                     src={item.src}
-                    alt={item.title}
+                    alt={item.alt || item.title}
                     loading="lazy"
                     className="h-full w-full object-cover transition duration-700 group-hover:scale-[1.04]"
                   />
@@ -1218,8 +1238,8 @@ export function PortfolioPage({ activeCase, onOpenCase, onCloseCase }) {
         <div className="flex flex-col gap-5 md:flex-row md:items-end md:justify-between">
           <SectionHead
             eyebrow="Портфолио студии"
-            title="Реализованные"
-            accent="проекты и кейсы"
+            title="Проекты в"
+            accent="3D-визуализации"
             text="Каждый кейс — это точная геометрия по рабочей документации и свет, который продаёт квадратный метр."
           />
           <div className="text-[13px] text-zinc-500">Нажмите на кейс, чтобы открыть все ракурсы</div>
@@ -1236,7 +1256,7 @@ export function PortfolioPage({ activeCase, onOpenCase, onCloseCase }) {
                 >
                   <img
                     src={item.cover}
-                    alt={item.title}
+                    alt={item.coverAlt || item.title}
                     loading="lazy"
                     className={`h-full w-full object-cover ${item.coverAlign ?? 'object-left'} transition duration-700 group-hover:scale-[1.02]`}
                   />
