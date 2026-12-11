@@ -4,6 +4,27 @@ import path from 'node:path';
 const API = 'https://api.vk.com/method';
 const API_VERSION = '5.199';
 
+const BASE_HASHTAGS = [
+  '#архитектурнаявизуализация',
+  '#3Dвизуализация',
+  '#архитектура',
+  '#благовещенск',
+  '#АГО',
+  '#градсовет',
+  '#GRADFOCUS',
+];
+
+const TARGETED_HASHTAGS = [
+  { test: /фасад|реновац|реконструкц/i, tags: ['#реновацияфасада', '#реконструкцияфасада'] },
+  { test: /гостиниц|отел|hotel/i, tags: ['#гостиница'] },
+  { test: /автовокзал|вокзал|терминал|перрон|транспорт/i, tags: ['#автовокзал', '#транспортныйузел', '#общественнаяархитектура'] },
+  { test: /жил|квартал|дом|апартамент/i, tags: ['#жилойкомплекс', '#девелопмент'] },
+  { test: /бизнес|офис|делов/i, tags: ['#бизнесцентр', '#общественнаяархитектура'] },
+  { test: /интерьер/i, tags: ['#интерьер', '#дизайнинтерьера'] },
+  { test: /концепц/i, tags: ['#архитектурнаяконцепция'] },
+  { test: /благоустройств|набережн|парк|сквер/i, tags: ['#благоустройство', '#городскаясреда'] },
+];
+
 function parseEnv(text) {
   const out = {};
   for (const raw of text.split(/\r?\n/)) {
@@ -32,6 +53,10 @@ function getArg(name) {
   return process.argv[i + 1] ?? null;
 }
 
+function hasFlag(name) {
+  return process.argv.includes(name);
+}
+
 function getArgs(name) {
   const out = [];
   for (let i = 0; i < process.argv.length; i++) {
@@ -43,6 +68,38 @@ function getArgs(name) {
     }
   }
   return out;
+}
+
+function normalizeTags(input) {
+  return input
+    .split(/[\s,]+/)
+    .map((t) => t.trim())
+    .filter(Boolean)
+    .map((t) => (t.startsWith('#') ? t : `#${t}`));
+}
+
+function buildHashtags(message, override) {
+  if (override) {
+    const tags = normalizeTags(override);
+    return tags.length ? tags : [];
+  }
+  const picked = [...BASE_HASHTAGS];
+  for (const rule of TARGETED_HASHTAGS) {
+    if (rule.test.test(message)) {
+      for (const tag of rule.tags) {
+        if (!picked.includes(tag)) picked.push(tag);
+      }
+    }
+  }
+  return picked.slice(0, 9);
+}
+
+function appendHashtags(message, override, disabled) {
+  if (disabled) return message;
+  if (/(^|\s)#[-_А-Яа-яA-Za-z0-9]+/u.test(message) && !override) return message;
+  const tags = buildHashtags(message, override);
+  if (!tags.length) return message;
+  return `${message.trimEnd()}\n\n${tags.join(' ')}`;
 }
 
 async function vk(method, params, token) {
@@ -100,9 +157,9 @@ async function uploadWallPhoto(filePath, groupId, token) {
 async function main() {
   const envPath = getArg('--env') || path.resolve(process.cwd(), '.env.local');
   const env = await loadEnv(envPath);
-  const token = env.VK_ACCESS_TOKEN;
+  const token = env.VK_USER_TOKEN || env.VK_ACCESS_TOKEN;
   const groupId = env.VK_GROUP_ID || getArg('--group-id');
-  if (!token) throw new Error(`VK_ACCESS_TOKEN not found in ${envPath}`);
+  if (!token) throw new Error(`VK_USER_TOKEN/VK_ACCESS_TOKEN not found in ${envPath}`);
   if (!groupId) throw new Error(`VK_GROUP_ID not found in ${envPath}`);
 
   let message = getArg('--message') || '';
@@ -110,6 +167,10 @@ async function main() {
   if (messageFile) message = await fs.readFile(messageFile, 'utf8');
   message = message.trim();
   if (!message) throw new Error('Message is empty. Use --message or --message-file');
+
+  const hashtagsOverride = getArg('--hashtags');
+  const noHashtags = hasFlag('--no-hashtags');
+  message = appendHashtags(message, hashtagsOverride, noHashtags);
 
   const images = getArgs('--images');
   if (images.length === 0) throw new Error('No images passed. Use --images <path1> <path2> ...');
