@@ -39,6 +39,7 @@ import {
 
 const PHONE_DISPLAY = '+7 (914) 392-54-03';
 const PHONE_HREF = 'tel:+79143925403';
+const VK_URL = 'https://vk.com/gradfocus';
 const TELEGRAM_URL = 'https://t.me/apex_vision_studio';
 const EMAIL = 'efremov.apex@gmail.com';
 const COMPARE_DAY = '/renders/1_GOLDEN_HOUR/gh-6.jpg';
@@ -1926,6 +1927,21 @@ export function Footer() {
               <a href={PHONE_HREF} className="flex items-center gap-2.5 whitespace-nowrap text-zinc-200 transition hover:text-amber-300">
                 <Phone className="h-4 w-4 shrink-0 text-amber-400" />
                 {PHONE_DISPLAY}
+              </a>
+              <a
+                href={VK_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-2.5 whitespace-nowrap text-zinc-200 transition hover:text-amber-300"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                  className="h-4 w-4 shrink-0 text-amber-400 fill-current"
+                >
+                  <path d="M12.785 16.241s.288-.032.436-.194c.136-.148.132-.427.132-.427s-.02-1.304.586-1.496c.597-.19 1.364 1.26 2.178 1.817.615.421 1.083.329 1.083.329l2.176-.03s1.138-.07.599-.965c-.044-.073-.315-.663-1.622-1.875-1.368-1.268-1.185-1.063.463-3.255.998-1.327 1.398-2.137 1.273-2.484-.119-.33-.855-.243-.855-.243l-2.45.015s-.182-.025-.317.056c-.132.08-.217.266-.217.266s-.39 1.037-.91 1.919c-1.097 1.86-1.535 1.959-1.715 1.844-.417-.267-.313-1.073-.313-1.646 0-1.79.274-2.536-.533-2.728-.268-.064-.465-.106-1.15-.113-.879-.009-1.623.003-2.044.209-.28.137-.496.443-.364.46.163.022.531.099.726.364.253.343.244 1.113.244 1.113s.145 2.123-.338 2.387c-.332.181-.787-.188-1.765-1.876-.5-.866-.878-1.824-.878-1.824s-.073-.179-.203-.275c-.158-.117-.379-.154-.379-.154l-2.328.015s-.349.01-.477.161c-.114.134-.009.412-.009.412s1.822 4.264 3.886 6.411c1.894 1.969 4.043 1.84 4.043 1.84h.974z" />
+                </svg>
+                ВКонтакте
               </a>
               <a
                 href={TELEGRAM_URL}
