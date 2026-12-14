@@ -516,7 +516,7 @@ export const SEO_TEXT = {
 };
 
 function setMeta(name, value, attribute = 'name') {
-  const element = document.head.querySelector(`${attribute}="${name}"`);
+  const element = document.head.querySelector(`meta[${attribute}="${name}"]`);
   if (element) element.setAttribute('content', value);
 }
 
