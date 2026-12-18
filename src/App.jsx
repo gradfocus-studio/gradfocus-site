@@ -9,6 +9,7 @@ const PHONE_DISPLAY = '+7 (914) 392-54-03';
 const PHONE_HREF = 'tel:+79143925403';
 const VK_URL = 'https://vk.com/gradfocus';
 const TELEGRAM_URL = 'https://t.me/apex_vision_studio';
+const GIS_URL = 'https://2gis.ru/blagoveshchensk/firm/70000001117478952';
 const EMAIL = 'efremov.apex@gmail.com';
 const COMPARE_DAY = '/renders/1_GOLDEN_HOUR/gh-6.jpg';
 const COMPARE_EVENING = '/renders/1_GOLDEN_HOUR/gh-5.jpg';
@@ -1796,6 +1797,10 @@ export function Footer() {
               <a href={TELEGRAM_URL} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2.5 whitespace-nowrap text-zinc-200 transition hover:text-amber-300">
                 <Send className="h-4 w-4 shrink-0 text-amber-400" />
                 Telegram @apex_vision_studio
+              </a>
+              <a href={GIS_URL} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2.5 whitespace-nowrap text-zinc-200 transition hover:text-amber-300">
+                <MapPin className="h-4 w-4 shrink-0 text-amber-400" />
+                2ГИС
               </a>
               <a href={`mailto:${EMAIL}`} className="flex items-center gap-2.5 whitespace-nowrap text-zinc-200 transition hover:text-amber-300">
                 <Mail className="h-4 w-4 shrink-0 text-amber-400" />
